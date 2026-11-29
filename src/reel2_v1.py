@@ -15,7 +15,7 @@ OP = [('MOVISTAR', (70, 150, 255)), ('VODAFONE', (235, 60, 60)), ('ORANGE', (255
 SAFE_CX = 491
 FOTOS = '/home/claude/fotos/'
 VID = '/home/claude/movilive-reels/videos/'
-TOTAL = 42.3
+TOTAL = 45.9
 
 def ease(t): t = max(0, min(1, t)); return t * t * (3 - 2 * t)
 def fade(t, a, b): return ease((t - a) / max(1e-6, b - a))
@@ -48,7 +48,7 @@ BG = {
 
 # ---------- escenas (tiempos de la locución) ----------
 S = [('cover', 0.0, 4.0), ('pantalla', 4.0, 13.2), ('frente', 13.2, 22.3),
-     ('logo', 22.3, 26.7), ('bolso', 26.7, 35.45), ('negro', 35.45, TOTAL)]
+     ('logo', 22.3, 26.7), ('bolso', 26.7, 39.1), ('negro', 39.1, TOTAL)]
 def scene_at(t):
     for i, (k, a, b) in enumerate(S):
         if a <= t < b: return i
@@ -97,6 +97,13 @@ def check(d, cx, cy, r, a):
     if a <= 0: return
     c = GREEN + (int(255 * a),)
     d.line((cx - r, cy, cx - r * 0.3, cy + r * 0.7, cx + r, cy - r * 0.7), fill=c, width=13, joint='curve')
+
+def heart(d, cx, cy, r, a):
+    if a <= 0: return
+    c = RED + (int(255 * a),)
+    d.ellipse((cx - r, cy - r * 0.75, cx, cy + r * 0.25), fill=c)
+    d.ellipse((cx, cy - r * 0.75, cx + r, cy + r * 0.25), fill=c)
+    d.polygon([(cx - r * 0.97, cy - r * 0.1), (cx + r * 0.97, cy - r * 0.1), (cx, cy + r * 0.95)], fill=c)
 
 def mix(c1, c2, k): return tuple(int(c1[i] * (1 - k) + c2[i] * k) for i in range(3))
 
@@ -171,9 +178,15 @@ def frame(t):
         a2 = fade(t, 30.05, 30.35) * (1 - fade(t, 34.35, 34.5))
         text_c(d, 340, 'Tus dudas,', f_t1, WHITE, a2)
         text_c(d, 450, 'aquí en comentarios', f_t2, WHITE, a2)
-        a3 = fade(t, 34.45, 34.75)
-        text_c(d, 340, 'Síguenos', f_t1, WHITE, a3)
-        text_c(d, 460, '@movilive.global', f_mid, RED, a3)
+        a3 = fade(t, 34.5, 34.75) * (1 - fade(t, 35.5, 35.65))
+        heart(d, SAFE_CX, 395, 70, a3)
+        text_c(d, 480, 'Dale a Me gusta', f_t1, WHITE, a3)
+        a4 = fade(t, 35.6, 35.85) * (1 - fade(t, 37.55, 37.7))
+        text_c(d, 340, 'Compártelo', f_t1, WHITE, a4)
+        text_c(d, 450, 'con quien lo necesite', f_t2, WHITE, fade(t, 36.7, 37.0) * a4)
+        a5 = fade(t, 37.65, 37.9)
+        text_c(d, 340, 'Síguenos', f_t1, WHITE, a5)
+        text_c(d, 460, '@movilive.global', f_mid, RED, a5)
 
     else:  # cierre de marca
         if i == 0: pass
@@ -183,14 +196,14 @@ def frame(t):
             lg.putalpha(lg.split()[3].point(lambda v: int(v * la)))
             ov.alpha_composite(lg, (SAFE_CX - lw // 2, 640))
             yb = 640 + lg.height + 60
-            text_c(d, yb, 'Inteligencia creativa para el', f_sm, WHITE, fade(t, 36.9, 37.3))
-            text_c(d, yb + 58, 'mundo audiovisual y digital', f_sm, WHITE, fade(t, 38.7, 39.1))
-            text_c(d, 1250, '@movilive.global', f_mid, RED, fade(t, 40.4, 40.9))
+            text_c(d, yb, 'Inteligencia creativa para el', f_sm, WHITE, fade(t, 40.55, 40.95))
+            text_c(d, yb + 58, 'mundo audiovisual y digital', f_sm, WHITE, fade(t, 42.35, 42.75))
+            text_c(d, 1250, '@movilive.global', f_mid, RED, fade(t, 44.05, 44.5))
 
     img.alpha_composite(ov)
     top = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dt = ImageDraw.Draw(top)
-    if t < 35.45: draw_caps(dt, t)
-    ka = 1 - fade(t, 35.2, 35.5)
+    if t < 39.1: draw_caps(dt, t)
+    ka = 1 - fade(t, 38.85, 39.15)
     if ka > 0 and t > 4.0:
         lg = LOGO_SMALL.copy(); lg.putalpha(LOGO_SMALL.split()[3].point(lambda v: int(v * ka * fade(t, 4.0, 4.4))))
         top.alpha_composite(lg, LOGO_POS)
