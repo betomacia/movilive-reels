@@ -28,7 +28,7 @@ CLIP = {
     'rear': U + 'a57a130b-ElevenLabs_video_kling-3-0-pro_Roof-mounted_re_2026-12-25T20_30_52.mp4',
     'side': U + '1b1ad513-ElevenLabs_video_kling-3-0-pro_Roof-mounted_si_2026-12-25T20_30_43.mp4',
     'ext': U + '6fa7b352-ElevenLabs_video_kling-3-0-pro_The_patrol_car__2026-12-26T09_42_34.mp4',
-    'radio': U + '4a01da16-ElevenLabs_video_kling-3-0-pro_Inside_the_spee_2026-12-26T14_03_51.mp4',
+    'radio': U + 'a475e760-ElevenLabs_video_eleven-lipsync_2026-12-26T18_03_42.mp4',
     'ag1': U + '0506a850-ElevenLabs_video_eleven-lipsync_2026-12-26T13_05_27.mp4',
     'ag2': U + '1e040f54-ElevenLabs_video_eleven-lipsync_2026-12-26T13_00_56.mp4',
 }
@@ -144,7 +144,7 @@ Q_CENT = P([(256, 222), (930, 200), (930, 890), (253, 892)])
 # ---------- plano por plano ----------
 SEG = [
     (0.00, 1.40, 'front', 0.0), (1.40, 4.30, 'central1', 0), (4.30, 6.00, 'bar', 0),
-    (6.00, 8.10, 'side', 0.0), (8.10, 10.65, 'radio', 0.0), (10.65, 16.30, 'ag1', 2.47),
+    (6.00, 8.18, 'side', 0.0), (8.18, 10.65, 'radio', 0.0), (10.65, 16.30, 'ag1', 2.47),
     (16.30, 19.20, 'centralfix', 0), (19.20, 22.40, 'ext', 0.0), (22.40, 25.10, 'dash', 0),
     (25.10, 27.90, 'central4', 0), (27.90, 31.60, 'seat', 0), (31.60, 33.60, 'front', 1.0),
     (33.60, 36.04, 'rear', 0.0), (36.04, 44.40, 'ag2', 0.0), (44.40, 46.60, 'ext', 2.8),
@@ -161,7 +161,7 @@ def render_seg(i, t):
     a, b, k, off = SEG[i]; lt = t - a
     if k in ('front', 'side', 'rear', 'ext', 'ag1', 'ag2', 'radio'):
         sp = SPEED.get((k, a), 1.0)
-        lead = LIPLEAD if k in ('ag1', 'ag2') else 0.0
+        lead = LIPLEAD if k in ('ag1', 'ag2', 'radio') else 0.0
         fr = SRC[k].at(min(4.99 if k not in ('ag1', 'ag2') else 99, off + lt * sp + lead))
         if k == 'radio': fr = blue_flash(fr, t, 0.12)
         if k in ('front', 'side', 'rear', 'ext'):
@@ -300,7 +300,7 @@ def graphics(ov, t):
     radio_chip(d, t, 8.18, 10.30, 'UNIDAD 12 → CENTRAL')
     if 4.30 <= t < 6.00:
         tag(d, CX - 300, 1150, 'CÁMARA OCULTA EN LAS LUCES', RED, fade(t, 4.4, 4.6))
-    if 6.00 <= t < 8.10:
+    if 6.00 <= t < 8.18:
         live_badge(d, 90, 1150, t, 'CÁMARA LATERAL', fade(t, 6.05, 6.2))
     if 16.30 <= t < 19.20:
         a = fade(t, 16.5, 16.7)
