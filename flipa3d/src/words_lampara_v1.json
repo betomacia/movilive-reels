@@ -1,0 +1,427 @@
+[
+  {
+    "text": "[mysterious]",
+    "start": 0.0,
+    "end": 0.064
+  },
+  {
+    "text": "Adivina,",
+    "start": 0.08,
+    "end": 0.8
+  },
+  {
+    "text": "adivinanza…",
+    "start": 0.88,
+    "end": 2.04
+  },
+  {
+    "text": "De",
+    "start": 2.32,
+    "end": 2.4
+  },
+  {
+    "text": "día",
+    "start": 2.48,
+    "end": 2.64
+  },
+  {
+    "text": "es",
+    "start": 2.72,
+    "end": 2.8
+  },
+  {
+    "text": "blanca",
+    "start": 2.88,
+    "end": 3.28
+  },
+  {
+    "text": "y",
+    "start": 3.6,
+    "end": 3.68
+  },
+  {
+    "text": "no",
+    "start": 3.76,
+    "end": 3.84
+  },
+  {
+    "text": "dice",
+    "start": 3.92,
+    "end": 4.16
+  },
+  {
+    "text": "nada.",
+    "start": 4.24,
+    "end": 4.76
+  },
+  {
+    "text": "Pero",
+    "start": 5.04,
+    "end": 5.2
+  },
+  {
+    "text": "cuando",
+    "start": 5.28,
+    "end": 5.52
+  },
+  {
+    "text": "cae",
+    "start": 5.6,
+    "end": 5.84
+  },
+  {
+    "text": "la",
+    "start": 5.88,
+    "end": 5.92
+  },
+  {
+    "text": "noche…",
+    "start": 6.0,
+    "end": 6.6
+  },
+  {
+    "text": "te",
+    "start": 6.8,
+    "end": 6.96
+  },
+  {
+    "text": "cuenta",
+    "start": 7.0,
+    "end": 7.36
+  },
+  {
+    "text": "tu",
+    "start": 7.44,
+    "end": 7.52
+  },
+  {
+    "text": "mejor",
+    "start": 7.6,
+    "end": 7.92
+  },
+  {
+    "text": "recuerdo.",
+    "start": 8.0,
+    "end": 8.8
+  },
+  {
+    "text": "Pista:",
+    "start": 9.04,
+    "end": 9.68
+  },
+  {
+    "text": "no",
+    "start": 9.76,
+    "end": 9.84
+  },
+  {
+    "text": "es",
+    "start": 9.92,
+    "end": 10.0
+  },
+  {
+    "text": "la",
+    "start": 10.04,
+    "end": 10.08
+  },
+  {
+    "text": "tele.",
+    "start": 10.16,
+    "end": 10.64
+  },
+  {
+    "text": "Ni",
+    "start": 10.72,
+    "end": 10.8
+  },
+  {
+    "text": "un",
+    "start": 10.88,
+    "end": 10.96
+  },
+  {
+    "text": "álbum",
+    "start": 11.0,
+    "end": 11.2
+  },
+  {
+    "text": "de",
+    "start": 11.28,
+    "end": 11.36
+  },
+  {
+    "text": "fotos.",
+    "start": 11.4,
+    "end": 11.92
+  },
+  {
+    "text": "[excited]",
+    "start": 12.08,
+    "end": 12.126
+  },
+  {
+    "text": "¡Soy",
+    "start": 12.137,
+    "end": 12.32
+  },
+  {
+    "text": "Flipa!",
+    "start": 12.4,
+    "end": 12.92
+  },
+  {
+    "text": "¿Lo",
+    "start": 13.04,
+    "end": 13.12
+  },
+  {
+    "text": "tienes?",
+    "start": 13.2,
+    "end": 13.76
+  },
+  {
+    "text": "[whispering]",
+    "start": 13.92,
+    "end": 14.091
+  },
+  {
+    "text": "Apaga",
+    "start": 14.126,
+    "end": 14.32
+  },
+  {
+    "text": "la",
+    "start": 14.36,
+    "end": 14.4
+  },
+  {
+    "text": "luz…",
+    "start": 14.48,
+    "end": 15.0
+  },
+  {
+    "text": "tres,",
+    "start": 15.2,
+    "end": 15.92
+  },
+  {
+    "text": "dos,",
+    "start": 16.12,
+    "end": 16.64
+  },
+  {
+    "text": "uno…",
+    "start": 16.72,
+    "end": 17.16
+  },
+  {
+    "text": "[excited]",
+    "start": 17.36,
+    "end": 17.413
+  },
+  {
+    "text": "¡Una",
+    "start": 17.427,
+    "end": 17.6
+  },
+  {
+    "text": "lámpara",
+    "start": 17.68,
+    "end": 18.0
+  },
+  {
+    "text": "con",
+    "start": 18.08,
+    "end": 18.24
+  },
+  {
+    "text": "tu",
+    "start": 18.32,
+    "end": 18.4
+  },
+  {
+    "text": "foto",
+    "start": 18.52,
+    "end": 18.64
+  },
+  {
+    "text": "favorita",
+    "start": 18.72,
+    "end": 19.12
+  },
+  {
+    "text": "dentro!",
+    "start": 19.2,
+    "end": 19.68
+  },
+  {
+    "text": "Tu",
+    "start": 19.84,
+    "end": 19.92
+  },
+  {
+    "text": "familia,",
+    "start": 20.0,
+    "end": 20.56
+  },
+  {
+    "text": "tu",
+    "start": 20.6,
+    "end": 20.64
+  },
+  {
+    "text": "mascota,",
+    "start": 20.72,
+    "end": 21.36
+  },
+  {
+    "text": "ese",
+    "start": 21.48,
+    "end": 21.6
+  },
+  {
+    "text": "viaje…",
+    "start": 21.72,
+    "end": 22.32
+  },
+  {
+    "text": "impresa",
+    "start": 22.44,
+    "end": 22.8
+  },
+  {
+    "text": "en",
+    "start": 22.88,
+    "end": 23.04
+  },
+  {
+    "text": "3D.",
+    "start": 23.12,
+    "end": 23.68
+  },
+  {
+    "text": "Y",
+    "start": 23.72,
+    "end": 23.76
+  },
+  {
+    "text": "al",
+    "start": 23.84,
+    "end": 23.92
+  },
+  {
+    "text": "encenderla…",
+    "start": 24.0,
+    "end": 24.773
+  },
+  {
+    "text": "aparece",
+    "start": 24.827,
+    "end": 25.2
+  },
+  {
+    "text": "tu",
+    "start": 25.28,
+    "end": 25.44
+  },
+  {
+    "text": "recuerdo.",
+    "start": 25.52,
+    "end": 26.16
+  },
+  {
+    "text": "Un",
+    "start": 26.24,
+    "end": 26.32
+  },
+  {
+    "text": "regalo",
+    "start": 26.4,
+    "end": 26.72
+  },
+  {
+    "text": "que",
+    "start": 26.88,
+    "end": 26.96
+  },
+  {
+    "text": "nadie",
+    "start": 27.04,
+    "end": 27.36
+  },
+  {
+    "text": "olvida.",
+    "start": 27.4,
+    "end": 28.08
+  },
+  {
+    "text": "[excited]",
+    "start": 28.091,
+    "end": 28.137
+  },
+  {
+    "text": "Pídela",
+    "start": 28.149,
+    "end": 28.4
+  },
+  {
+    "text": "en",
+    "start": 28.48,
+    "end": 28.56
+  },
+  {
+    "text": "flipa3d.com",
+    "start": 28.68,
+    "end": 29.76
+  },
+  {
+    "text": "o",
+    "start": 29.92,
+    "end": 29.96
+  },
+  {
+    "text": "escríbenos",
+    "start": 30.0,
+    "end": 30.56
+  },
+  {
+    "text": "por",
+    "start": 30.6,
+    "end": 30.64
+  },
+  {
+    "text": "WhatsApp.",
+    "start": 30.72,
+    "end": 31.36
+  },
+  {
+    "text": "Flipa3D…",
+    "start": 31.44,
+    "end": 32.48
+  },
+  {
+    "text": "¡diseñamos",
+    "start": 32.52,
+    "end": 33.2
+  },
+  {
+    "text": "lo",
+    "start": 33.28,
+    "end": 33.36
+  },
+  {
+    "text": "que",
+    "start": 33.44,
+    "end": 33.52
+  },
+  {
+    "text": "te",
+    "start": 33.6,
+    "end": 33.68
+  },
+  {
+    "text": "flipa!",
+    "start": 33.76,
+    "end": 34.4
+  }
+]

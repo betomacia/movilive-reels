@@ -1,0 +1,492 @@
+[
+  {
+    "text": "[mysterious]",
+    "start": 0.0,
+    "end": 0.064
+  },
+  {
+    "text": "Adivina,",
+    "start": 0.08,
+    "end": 0.8
+  },
+  {
+    "text": "adivinanza…",
+    "start": 0.88,
+    "end": 2.08
+  },
+  {
+    "text": "No",
+    "start": 2.4,
+    "end": 2.48
+  },
+  {
+    "text": "está",
+    "start": 2.6,
+    "end": 2.76
+  },
+  {
+    "text": "en",
+    "start": 2.8,
+    "end": 2.88
+  },
+  {
+    "text": "ninguna",
+    "start": 2.96,
+    "end": 3.36
+  },
+  {
+    "text": "tienda.",
+    "start": 3.44,
+    "end": 4.2
+  },
+  {
+    "text": "Nadie",
+    "start": 4.48,
+    "end": 4.8
+  },
+  {
+    "text": "la",
+    "start": 4.84,
+    "end": 4.88
+  },
+  {
+    "text": "ha",
+    "start": 4.96,
+    "end": 5.04
+  },
+  {
+    "text": "fabricado",
+    "start": 5.2,
+    "end": 5.52
+  },
+  {
+    "text": "nunca.",
+    "start": 5.6,
+    "end": 6.16
+  },
+  {
+    "text": "Y",
+    "start": 6.4,
+    "end": 6.48
+  },
+  {
+    "text": "ahora",
+    "start": 6.56,
+    "end": 6.8
+  },
+  {
+    "text": "mismo…",
+    "start": 6.84,
+    "end": 7.48
+  },
+  {
+    "text": "solo",
+    "start": 7.76,
+    "end": 7.92
+  },
+  {
+    "text": "existe",
+    "start": 8.0,
+    "end": 8.56
+  },
+  {
+    "text": "en",
+    "start": 8.64,
+    "end": 8.72
+  },
+  {
+    "text": "tu",
+    "start": 8.76,
+    "end": 8.8
+  },
+  {
+    "text": "cabeza.",
+    "start": 8.88,
+    "end": 9.64
+  },
+  {
+    "text": "Pista:",
+    "start": 9.92,
+    "end": 10.64
+  },
+  {
+    "text": "es",
+    "start": 10.72,
+    "end": 10.88
+  },
+  {
+    "text": "única.",
+    "start": 10.96,
+    "end": 11.52
+  },
+  {
+    "text": "Como",
+    "start": 11.76,
+    "end": 11.92
+  },
+  {
+    "text": "tú.",
+    "start": 12.0,
+    "end": 12.36
+  },
+  {
+    "text": "[excited]",
+    "start": 12.56,
+    "end": 12.624
+  },
+  {
+    "text": "¡Soy",
+    "start": 12.64,
+    "end": 12.88
+  },
+  {
+    "text": "Flipa!",
+    "start": 13.04,
+    "end": 13.56
+  },
+  {
+    "text": "¿La",
+    "start": 13.68,
+    "end": 13.76
+  },
+  {
+    "text": "tienes?",
+    "start": 13.84,
+    "end": 14.44
+  },
+  {
+    "text": "Tres,",
+    "start": 14.64,
+    "end": 15.28
+  },
+  {
+    "text": "dos,",
+    "start": 15.36,
+    "end": 15.92
+  },
+  {
+    "text": "uno…",
+    "start": 16.0,
+    "end": 16.36
+  },
+  {
+    "text": "¡Tu",
+    "start": 16.56,
+    "end": 16.64
+  },
+  {
+    "text": "pieza",
+    "start": 16.8,
+    "end": 17.04
+  },
+  {
+    "text": "especial!",
+    "start": 17.12,
+    "end": 17.8
+  },
+  {
+    "text": "Esa",
+    "start": 18.0,
+    "end": 18.24
+  },
+  {
+    "text": "que",
+    "start": 18.32,
+    "end": 18.4
+  },
+  {
+    "text": "no",
+    "start": 18.44,
+    "end": 18.48
+  },
+  {
+    "text": "encuentras",
+    "start": 18.56,
+    "end": 19.04
+  },
+  {
+    "text": "en",
+    "start": 19.12,
+    "end": 19.2
+  },
+  {
+    "text": "ningún",
+    "start": 19.32,
+    "end": 19.6
+  },
+  {
+    "text": "sitio:",
+    "start": 19.72,
+    "end": 20.24
+  },
+  {
+    "text": "un",
+    "start": 20.32,
+    "end": 20.4
+  },
+  {
+    "text": "soporte",
+    "start": 20.48,
+    "end": 20.88
+  },
+  {
+    "text": "a",
+    "start": 20.907,
+    "end": 20.933
+  },
+  {
+    "text": "tu",
+    "start": 20.96,
+    "end": 21.04
+  },
+  {
+    "text": "medida",
+    "start": 21.12,
+    "end": 21.44
+  },
+  {
+    "text": "exacta,",
+    "start": 21.64,
+    "end": 22.16
+  },
+  {
+    "text": "una",
+    "start": 22.24,
+    "end": 22.32
+  },
+  {
+    "text": "figura",
+    "start": 22.4,
+    "end": 22.72
+  },
+  {
+    "text": "única,",
+    "start": 22.8,
+    "end": 23.36
+  },
+  {
+    "text": "el",
+    "start": 23.44,
+    "end": 23.52
+  },
+  {
+    "text": "regalo",
+    "start": 23.6,
+    "end": 23.92
+  },
+  {
+    "text": "que",
+    "start": 23.96,
+    "end": 24.0
+  },
+  {
+    "text": "imaginaste…",
+    "start": 24.08,
+    "end": 24.96
+  },
+  {
+    "text": "o",
+    "start": 25.0,
+    "end": 25.04
+  },
+  {
+    "text": "ese",
+    "start": 25.12,
+    "end": 25.36
+  },
+  {
+    "text": "repuesto",
+    "start": 25.48,
+    "end": 25.84
+  },
+  {
+    "text": "que",
+    "start": 25.88,
+    "end": 25.92
+  },
+  {
+    "text": "ya",
+    "start": 26.0,
+    "end": 26.08
+  },
+  {
+    "text": "no",
+    "start": 26.16,
+    "end": 26.24
+  },
+  {
+    "text": "venden.",
+    "start": 26.373,
+    "end": 26.88
+  },
+  {
+    "text": "Nos",
+    "start": 26.96,
+    "end": 27.04
+  },
+  {
+    "text": "mandas",
+    "start": 27.12,
+    "end": 27.44
+  },
+  {
+    "text": "una",
+    "start": 27.52,
+    "end": 27.6
+  },
+  {
+    "text": "foto,",
+    "start": 27.68,
+    "end": 28.08
+  },
+  {
+    "text": "un",
+    "start": 28.12,
+    "end": 28.16
+  },
+  {
+    "text": "dibujo",
+    "start": 28.24,
+    "end": 28.72
+  },
+  {
+    "text": "o",
+    "start": 28.76,
+    "end": 28.8
+  },
+  {
+    "text": "la",
+    "start": 28.88,
+    "end": 28.96
+  },
+  {
+    "text": "idea…",
+    "start": 29.12,
+    "end": 29.52
+  },
+  {
+    "text": "la",
+    "start": 29.56,
+    "end": 29.6
+  },
+  {
+    "text": "diseñamos",
+    "start": 29.68,
+    "end": 30.24
+  },
+  {
+    "text": "en",
+    "start": 30.32,
+    "end": 30.4
+  },
+  {
+    "text": "3D…",
+    "start": 30.52,
+    "end": 31.04
+  },
+  {
+    "text": "¡y",
+    "start": 31.067,
+    "end": 31.12
+  },
+  {
+    "text": "la",
+    "start": 31.2,
+    "end": 31.28
+  },
+  {
+    "text": "hacemos",
+    "start": 31.333,
+    "end": 31.68
+  },
+  {
+    "text": "realidad!",
+    "start": 31.76,
+    "end": 32.36
+  },
+  {
+    "text": "[excited]",
+    "start": 32.48,
+    "end": 32.533
+  },
+  {
+    "text": "Pide",
+    "start": 32.547,
+    "end": 32.64
+  },
+  {
+    "text": "tu",
+    "start": 32.72,
+    "end": 32.8
+  },
+  {
+    "text": "presupuesto",
+    "start": 32.92,
+    "end": 33.36
+  },
+  {
+    "text": "sin",
+    "start": 33.44,
+    "end": 33.52
+  },
+  {
+    "text": "compromiso",
+    "start": 33.6,
+    "end": 34.08
+  },
+  {
+    "text": "en",
+    "start": 34.16,
+    "end": 34.32
+  },
+  {
+    "text": "flipa3d.com",
+    "start": 34.44,
+    "end": 35.6
+  },
+  {
+    "text": "o",
+    "start": 35.68,
+    "end": 35.76
+  },
+  {
+    "text": "por",
+    "start": 35.84,
+    "end": 35.92
+  },
+  {
+    "text": "WhatsApp.",
+    "start": 36.0,
+    "end": 36.64
+  },
+  {
+    "text": "Flipa3D…",
+    "start": 36.72,
+    "end": 37.76
+  },
+  {
+    "text": "¡diseñamos",
+    "start": 37.8,
+    "end": 38.48
+  },
+  {
+    "text": "lo",
+    "start": 38.52,
+    "end": 38.56
+  },
+  {
+    "text": "que",
+    "start": 38.64,
+    "end": 38.68
+  },
+  {
+    "text": "te",
+    "start": 38.72,
+    "end": 38.8
+  },
+  {
+    "text": "flipa!",
+    "start": 38.88,
+    "end": 39.44
+  }
+]
